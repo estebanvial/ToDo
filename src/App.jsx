@@ -224,7 +224,6 @@ function App() {
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
             <div>
               <h1 className="font-display text-4xl md:text-5xl font-bold mb-2 text-gradient">
-                Organisateur De Tâche by Volrock_
               </h1>
               <p className={`text-sm ${isDarkMode ? 'text-white/60' : 'text-midnight-600'}`}>
               </p>
@@ -538,5 +537,6 @@ function App() {
     </div>
   );
 }
+
 
 export default App;
